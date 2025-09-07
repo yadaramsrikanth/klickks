@@ -1,0 +1,97 @@
+/* Centering the form */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f9fafc;
+}
+
+/* Form box */
+.login-form {
+  width: 350px;
+  padding: 25px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.05);
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* On hover/focus */
+.login-form input:hover,
+.login-form input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+/* Error state */
+.error-input {
+  border-color: #e11d48 !important;
+}
+
+.error-text {
+  color: #e11d48;
+  font-size: 13px;
+  margin: -5px 0 5px 2px;
+}
+
+/* Submit button */
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+  background: #3730a3;
+}
+
+/* Success/Error messages */
+.message {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: green;
+}
+
+/* Register text */
+.register-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.register-text a {
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+.register-text a:hover {
+  text-decoration: underline;
+}
+.link-element-login{
+  text-decoration: none;
+}

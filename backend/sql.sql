@@ -5,4 +5,4 @@
 -- created_at DATETIME DEFAULT CURRENT_TIMESTAMP
 -- )
 
--- select * from users
+select * from users
